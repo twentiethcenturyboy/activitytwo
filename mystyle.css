@@ -1,0 +1,240 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+
+   color: white;
+   font-family: monospace;
+}
+
+.clicker a{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.5rem;
+  align-self: center;
+  padding-left: 1080px;
+  text-shadow: 2px 2px 8px #ffffff;
+}
+
+/*PAGE 1*/
+#aboutme{
+  background-image: url('images/aboutbg.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-color: #222222;   
+}
+
+#name_label{
+  display: flex;
+  justify-content: space-between;
+}
+
+#name_label h1{
+    font-size: 14rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: bold;
+    color: pink;
+    padding-top: 0px;
+    padding-left: 50px;
+    letter-spacing: 20px;
+    text-shadow: 5px 5px 8px #b3366b;
+}
+
+#full_name{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 2rem;
+  padding-top: 50px;
+  padding-right: 160px;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 8px #ffffff;
+  background-color: transparent;
+}
+
+#data{
+  display: flex;
+  align-items: left; 
+  gap: 0px; 
+}
+
+#data h4{
+  background-color: #222222;
+  text-shadow: 1px 1px 4px #ffffff;
+  padding: 2px;
+}
+
+#portrait img {
+  width: 380px;
+  height: auto;
+  object-fit: cover;
+  margin-left: 80px;
+
+  filter: drop-shadow(2px 0 0 rgb(255, 255, 255))
+          drop-shadow(-2px 0 0 rgb(255, 255, 255))
+          drop-shadow(0 2px 0 rgb(255, 255, 255))
+          drop-shadow(0 -2px 0 rgb(255, 255, 255));
+}
+
+.myinfo{
+  display: inline-block;   
+  border: 2px solid white;
+  padding: 13px;
+  background: linear-gradient(to right, #9f5ecb, #4e3de3);
+
+
+  font-size: 2rem;
+  margin-left:590px;
+  margin-right: 120px;
+  margin-bottom: 30px;
+}
+
+#myinfo h4{
+  text-shadow: 2px 2px 8px #ffffff;
+}
+
+.clicker #page1{
+  display: inline-block;   
+  border: 2px solid white;
+  border-radius: 15%;
+  padding: 0px;
+  margin-left: 1080px;
+  padding: 5px;
+  color: #5a41e0;
+
+  background: linear-gradient(to right, #21d3bd, #cbf8e7);
+
+}
+
+
+/*PAGE 2*/
+
+#dream {
+  background-image: url('images/dreambg.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-color: #222222;   
+}
+
+#writerlogo{
+    width: 890px;
+    height: auto;
+}
+
+#writer_desc{
+  font-size: 1.8rem;
+  text-align: center;
+  margin-left: 690px;
+  margin-right: 90px;
+  position: relative;
+}
+
+#writer_desc p{
+  color: black;
+  line-height: 1.3;
+}
+
+#writer_desc h3{
+  font-family: 'Times New Roman', Times, serif;
+  background: linear-gradient(to right, #ff512f, #dd2476); 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent;
+  background-clip: text; 
+  color: transparent;
+  letter-spacing: 2px;
+}
+
+.clicker #page2{
+  display: inline-block;   
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  padding: 9px;
+  border: 2px solid white;
+  border-radius: 15%;
+}
+
+.clicker #page2 a{  
+  font-size: 1.2rem;
+  padding-left: 20px;
+}
+
+
+/*PAGE 3*/
+#story{
+  background-image: url('images/storybg.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-color: #222222;  
+}
+
+#page3head{
+  margin-left: 300px;
+  margin-top: 40px;
+  font-family: 'Impact', sans-serif;
+  font-size: 5rem;
+  font-style: bold;
+  letter-spacing: 3px;
+  color: #54afdf;
+  -webkit-text-stroke: 1px white;
+
+  display: inline-block; 
+  border: 5px solid black;
+  border-bottom: 10px solid black;
+  padding-left: 20px; 
+  padding-right: 20px; 
+  background-color: #edcf51;
+  transform: rotate(-2deg);
+}
+
+.storypic{
+  height: 200px;
+  width: auto;
+}
+
+#fav_stories{
+    display: flex;
+    justify-content: space-between;
+    margin: 120px;
+    font-size: 1.5rem;
+    margin-bottom: 170px;
+}
+
+.box{
+  padding: 10px;
+  background-color: #edcf51;
+  border: 5px solid #ffffff;
+}
+
+.box h2, .box h4{
+  background-color: #222222;
+  padding-left: 10px;
+}
+
+.box h2 {
+  padding-top: 5px;
+}
+
+.box h4{
+  padding-bottom:10px;
+}
+
+.clicker #page3{
+  border: 2px solid #C0C0C0;
+  background: linear-gradient(to right, #9f5ecb, #4e3de3);
+  padding-top: 7px;
+  padding-bottom: 7px;
+  border-radius: 15%;
+}
+
+.clicker #page3 a{
+  color: #C0C0C0;
+  text-shadow: 2px 2px 8px #fbfafc00;
+  padding-left: 400px;
+  margin-bottom: 0;
+}
+
+.clicker #page3{
+  display: flex;
+}
